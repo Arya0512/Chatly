@@ -3,7 +3,7 @@ import './Sidebar.css'
 import { useContext, useEffect,useState } from 'react'
 import { MyContext } from './MyContext'
 import { v1 as uuidv1 } from "uuid"
-
+import chatlyLogo from "./assets/Chatly.png";
 
 function Sidebar({isOpen,onClose}) {
 
@@ -239,7 +239,7 @@ function Sidebar({isOpen,onClose}) {
 
             <button className='new-chat-btn' onClick={createNewChat}>
                 <img
-                    src="/src/assets/Chatly.png"
+                    src={chatlyLogo}
                     alt="Chat Icon"
                     className='logo'
                 />
