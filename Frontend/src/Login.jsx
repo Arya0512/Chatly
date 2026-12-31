@@ -23,7 +23,7 @@ function Login() {
             setLoading(true);
 
             const response = await fetch(
-                "http://localhost:8000/api/auth/login",
+                "https://chatly-0bm6.onrender.com/api/auth/login",
                 {
                     method: "POST",
                     headers: {

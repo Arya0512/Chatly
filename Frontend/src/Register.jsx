@@ -26,7 +26,7 @@ function Register() {
             setLoading(true);
 
             const response = await fetch(
-                "http://localhost:8000/api/auth/register",
+                "https://chatly-0bm6.onrender.com/api/auth/register",
                 {
                     method: "POST",
                     headers: {
