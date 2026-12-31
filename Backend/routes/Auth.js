@@ -3,7 +3,7 @@ import mongoose from "mongoose"
 import bcrypt from "bcrypt"
 import jwt from "jsonwebtoken"
 import User from "../models/User.js"
-import authMiddleware from "../middleware/authMiddleware.js";
+import authMiddleware from "../middleware/AuthMiddleware.js"
 const router=express.Router();
 
 router.post("/register",async(req,res)=>{

@@ -1,7 +1,7 @@
 import express from "express";
 import Thread from "../models/Thread.js";
 import chatlyResponse from "../utils/Chatly.js";
-import authMiddleware from "../middleware/authMiddleware.js";
+import authMiddleware from "../middleware/AuthMiddleware.js";
 
 const router = express.Router();
 
