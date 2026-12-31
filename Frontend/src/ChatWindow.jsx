@@ -58,7 +58,7 @@ function ChatWindow() {
         try {
 
             const response = await fetch(
-                "http://localhost:8000/api/chat",
+                "https://chatly-0bm6.onrender.com/api/chat",
                 option
             );
 
@@ -115,7 +115,7 @@ function ChatWindow() {
     };
     const getUser=async()=>{
         try{
-            const response=await fetch("http://localhost:8000/api/auth/me",{
+            const response=await fetch("https://chatly-0bm6.onrender.com/api/auth/me",{
                     method:"GET",
                     headers:{
                         Authorization:`Bearer ${authToken}`

@@ -38,7 +38,7 @@ function Sidebar({isOpen,onClose}) {
 
         try {
             const response = await fetch(
-                "http://localhost:8000/api/thread",
+                "https://chatly-0bm6.onrender.com/api/thread",
                 {
                     headers: {
                         Authorization: `Bearer ${authToken}`
@@ -88,7 +88,7 @@ function Sidebar({isOpen,onClose}) {
 
         try {
             const response = await fetch(
-                `http://localhost:8000/api/thread/${newThread}`,
+                `https://chatly-0bm6.onrender.com/api/thread/${newThread}`,
                 {
                     headers: {
                         Authorization: `Bearer ${authToken}`
@@ -118,7 +118,7 @@ function Sidebar({isOpen,onClose}) {
 
         try {
             const response = await fetch(
-                `http://localhost:8000/api/thread/${threadId}`,
+                `https://chatly-0bm6.onrender.com/api/thread/${threadId}`,
                 {
                     method: "DELETE",
                     headers: {
@@ -153,7 +153,7 @@ function Sidebar({isOpen,onClose}) {
 
         try {
             const response = await fetch(
-                `http://localhost:8000/api/thread/${threadId}/rename`,
+                `https://chatly-0bm6.onrender.com/api/thread/${threadId}/rename`,
                 {
                     method: "PATCH",
                     headers: {
@@ -196,7 +196,7 @@ function Sidebar({isOpen,onClose}) {
 
         try {
             const response = await fetch(
-                `http://localhost:8000/api/thread/${threadId}/pin`,
+                `https://chatly-0bm6.onrender.com/api/thread/${threadId}/pin`,
                 {
                     method: "PATCH",
                     headers: {
